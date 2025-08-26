@@ -3,11 +3,205 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+  <title>perquntas e respostas</title>
+ <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
+  <div>
+
+  <h1>1-Como funciona a regra da cascata no CSS?</h1>
+  
+  <p>A regra da cascata no CSS define a prioridade entre regras de estilo conflitantes, usando uma combinação de origem, especificidade e ordem de declaração. Quando múltiplas regras se aplicam a um mesmo elemento, o navegador segue uma ordem de precedência, começando pelas folhas de estilo do navegador, passando pelas folhas do usuário e chegando aos estilos do autor (externos, internos e inline), determinando qual estilo será aplicado com base em sua importância e nível de detalhe no seletor. 
+  </p>
+
+<div>
+  <h1>2-O que é especificidade e qual a diferença entre a especificidade do seletor pela tag, seletor pela classe e seletor pelo id.</h1>
+
+<p>
+A especificidade em CSS é um critério que determina qual regra de estilo será aplicada quando há conflitos entre diferentes seletores. A diferença entre os seletores de tag, classe e ID é a sua hierarquia de especificidade, com seletores de ID sendo os mais específicos, seguidos pelas classes e, por último, as tags, que são as menos específicas. Um seletor mais específico tem maior peso e, portanto, prevalece sobre seletores menos específicos. 
+
+
+
+
+
+  
+  
+    <h1>3-Explique a combinação de seletores, mostrando a combinação com espaço .primeiro h1, a combinação de filho .primeira > h1, a combinação de soma .primeira h1 + h1</h1>
+
+
+<p>A combinação de seletores em CSS permite selecionar elementos com base em suas relações hierárquicas. A combinação com espaço, como .primeiro h1, seleciona todos os elementos h1 que estão dentro de algum descendente de .primeiro, não importa o quão profundamente aninhados estejam. A combinação de filho direto, .primeira > h1, seleciona apenas os elementos h1 que são filhos diretos de .primeira. Já a combinação de irmãos adjacentes, .primeira h1 + h1, seleciona o h1 que vem imediatamente após outro h1 dentro de .primeira.
+</p>
+ 
+
+ 
+  <h1>
+    4-Explique o funcionamento das pseudo-classes: first-child, last-child, nth-child, nth-of-type
+   </h1>
+   <p>
+     As pseudo-classes em CSS permitem selecionar elementos com base em seu estado ou posição. Veja o funcionamento das mais comuns relacionadas à posição:
+     <ul>
+   first-child 
+   <br>
+   Ex pfirst
+   <br>
+   last-child 
+   <br>
+   Ex lilast-child 
+   <br>
+   nth-child(n)  fórmula ou palavra-chave (como odd ou even).
+   <br>
+   Ex tr:nth-child(2) seleciona o segundo  dentro de uma tabela.
+   <br>
+   nth-of-type(n) – semelhante ao nth-child, mas considera somente elementos do mesmo tipo.
+   <br>
+   Expnth-of-type(2) seleciona o segundo  entre os irmãos.
+   <br>
+   Essas pseudo-classes ajudam a aplicar estilos com base na posição dos elementos no DOM.
+     </ul>
+   </p>
+   
+   
+
+
+
+  <h1>5-Explique as diferenças entre display inline e display block, inclusive as propriedades que podem ser aplicadas a um que não se aplicam ao outro.</h1>
+  <p>
+    Elementos com display: inline ocupam apenas o espaço necessário e ficam na mesma linha que outros elementos, não iniciando uma nova linha. Já elementos com display: block ocupam toda a largura disponível e sempre começam em uma nova linha.
+Em termos de propriedades, elementos block aceitam largura (width), altura (height), margens verticais, e preenchimentos verticais, enquanto elementos inline geralmente não aplicam corretamente width, height, nem margens e paddings verticais.
+  </p>
+
+  <h1>6-Quais elementos são por padrão display inline e quais são display block.</h1>
+  <p>
+    Elementos display: inline por padrão:
+
+Esses elementos não iniciam em uma nova linha e apenas ocupam o espaço necessário ao seu conteúdo.
+  </p>
+
+<ol><a>
+
+ span
+<br>
+b, strong
+ <br>
+i, em<br>
+ u
+<br>
+ abbr
+ <br>
+ cite
+ <br>
+ code
+ <br>
+ small
+ <br>
+img (nota: inline, mas comporta-se como inline-block em muitos casos)
+ <br>
+ inpunt (embora tecnicamente seja inline-block)
+<br>
+label
+ <br>
+select
+ <br>
+  textarea (também inline-block na prática)
+ <br>
+ button (idem)</ol>
+ <ul>
+   Esses elementos ocupam toda a largura disponível e iniciam em uma nova linha.
+
+
+  <ul>
+p
+<br>
+h1, h2, h3, h4, h5, h6
+ul, ol, li
+<br>
+section
+<br>
+article
+<br>
+aside
+<br>
+nav
+<br>
+header
+<br>
+footer
+<br>
+main
+<br>
+form
+<br>
+table(alguns elementos internos têm comportamento próprio)
+<br>
+fieldset
+<br>
+blockquote
+  </ul>
+
+    <h1>7-Explique o serventia das propriedades margin, padding e border, bem como TODAS as opções possíveis de shorthand (1 valor, 2 valores, 3 valores e 4 valores), os sufixos: block, inline, top, bottom, left e right.</h1>
+    <p>
+      Funções:
+
+margin: espaço externo entre o elemento e outros elementos.
+
+padding: espaço interno entre o conteúdo e a borda do elemento.
+
+border: linha que contorna o elemento, entre o padding e o margin.
+Shorthand (atalhos):
+
+Funciona igual para margin e padding:
+
+1 valor: aplica em todos os lados.
+margin: 10px;
+
+2 valores: vertical | horizontal
+margin: 10px 20px; → topo/baixo = 10px, lados = 20px
+
+3 valores: topo | lados | baixo
+margin: 10px 20px 30px;
+
+4 valores: topo | direita | baixo | esquerda
+margin: 10px 20px 30px 40px;
+Sufixos direcional e lógico:
+ Direcionais físicos:
+
+-top, -right, -bottom, -left
+Ex: margin-top, padding-left, border-bottom
+
+ Lógicos (dependem da direção do texto, ex: LTR/RTL):
+
+-block: afeta top/bottom (eixo de bloco)
+
+-inline: afeta left/right (eixo inline)
+Ex: margin-inline, padding-block-start, border-inline-end
+    </p>
+  
+
+
+    <h1>8-Mostre a utilização da propriedade box-sizing: border-box</h1>
+    <p>O que faz box-sizing: border-box?
+
+      Ela muda a forma como o navegador calcula o tamanho total de um elemento.
+      Diferença prática:
+
+      Sem border-box (padrão):
+      A largura e altura do elemento não incluem o padding nem a borda.
+      Ou seja, se você disser que o elemento tem 300px de largura e ainda colocar 20px de padding e 5px de borda, ele vai acabar ficando maior do que 300px.
+      
+      Com border-box:
+      A largura e altura incluem tudo — conteúdo, padding e borda.
+      Então se você disser 300px, o navegador faz tudo caber dentro desses 300px.
+      Por que usar?
+
+Evita surpresas no layout.
+
+Facilita controlar tamanhos exatos de elementos.
+
+É mais previsível, especialmente ao usar padding e border.
+
+    </p>
+  </div>
+
   <button onclick="console.log('hello');">Press me</button>
   <script defer type="text/javascript" src="/main.js"></script>
 </body>
